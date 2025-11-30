@@ -6,7 +6,7 @@ This project implements a Recurrent Neural Network (RNN) using **Long Short-Term
 
 The model is trained on historical stock data containing the following features: Open, High, Low, Close, Adj Close, and Volume. The goal is to leverage the data from the past 60 trading days to predict these indicators for the next day.
 
-![Prediction Result](result.png)
+![Prediction Result](results.jpg)
 *(Please replace 'result.png' with the actual filename of your result chart image)*
 
 ## 🛠 Tech Stack
